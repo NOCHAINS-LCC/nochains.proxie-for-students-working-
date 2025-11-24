@@ -1,7 +1,6 @@
 # nochains.proxie-for-students
-english: working proxie server for students if you want to enter click [here](http://kefn.yzz.me/)
-espanol: servidor proxie funcinando para estudiantes click [aqui](http://kefn.yzz.me/)
+english: working proxie server for students if you want to enter click [here](http://kefn.yzz.me/)                                     ______________________________________________________________________________________________________________________________________________espanol: servidor proxie funcinando para estudiantes click [aqui](http://kefn.yzz.me/)
 # support/soporte
 
 si el proxie esta bloqueado en su escuela o quiere entrar al equipo de NOCHAIN.LCC aga click [aqui](dalmauc4507@swdubois.k12.in.us)
-if the proxie are blocked or you want to join the NOCHAINS.lCC team click [here](dalmauc4507@swdubois.k12.in.us)
+______________________________________________________________________________________________________________________________________________if the proxie are blocked or you want to join the NOCHAINS.lCC team click [here](dalmauc4507@swdubois.k12.in.us)
